@@ -6,15 +6,38 @@ NexSS encourages and leverages **tree thinking**. It uses the concepts and idiom
 
 It's important to note that this hierarchy **may not exist** in the source document. In NeXML and most other file formats that include rich tree data, the recognizable tree is constructed on-the-fly from collections of nodes and edges, related OTUs and various bits of metadata. While CSS can be used to style XML documents, working directly with such a tree is far beyond its capabilities.
 
-NexSS overcomes this through wishful thinking, by simply assuming that the tree we expect is present and (probably) rooted. So we can describe nodes and their properties (incl. metadata!), cladistic relationships as hierarchy, and tree-based visual styles. This puts the onus on the [NexSS interpreter](#TODO) to make sense of all this in a given tree-visualization app.
+NexSS overcomes this through **wishful thinking**, by simply assuming that the tree we expect is present and (probably) rooted. So we can describe nodes and their properties (including metadata), cladistic relationships as hierarchy, and tree-based visual styles. This puts the onus on the [NexSS interpreter](#TODO) to make sense of all this in a given tree-visualization app.
+
+#### Additional comparison operators for attribute testing
+
+Attribute selectors in NexSS resemble those in CSS, but with a wider range of operators (support for these may vary across implementations).
+
+- `=` equals
+- `!=` does not equal
+- `^=` starts with (strings only)
+- `$=` ends with (strings only)
+- `*=` contains (strings only)
+- `>` greater than
+- `>=` greater than or equal to
+- `<` less than
+- `<=` less than or equal to
+
+Unless specified, all these should have the expected results with string **or numeric** values. (The NexSS interpreter should coerce values to the expected type where possible, with string as the default type if coercion fails.)
+
+These operators make it easy to set threshold values for (e.g.) support values:
+```css
+node[nexss:support>0.5] {
+    border: 8px;  /* sets adjacent edge thickness */
+}
+
+node[nexss:habitatCount>=2] {
+    color:green;  /* colors node shape and label */
+}
+```
 
 #### Simplified testing of NeXML metadata
 
-Attribute selectors in NexSS resemble those in CSS, but with a wider range of operators (support for these may vary across implementations):
-- **=** equality
-- TODO
-- 
-- 
+
 
 #### Syntax is the same as CSS (but not as complete)
 
