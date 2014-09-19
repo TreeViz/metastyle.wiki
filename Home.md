@@ -1,14 +1,7 @@
-What is PhyloStyloTastic?
+What is PhyloStyloTastic? **Simple, portable styling** for phylogenetic (and other) trees!
 
-### For the experienced CSS user
+It uses a stylesheet language [which is not (quite) CSS](#TODO), but uses the same syntax and concepts to style tree figures for interactive display, printed output, etc.
 
-or alternately...
+We have a NexSS spec that explains the nitty-gritty details, or you can peruse a [conceptual overview](#TODO) to see if this is a tool that makes sense for you.
 
-### nexss is not (exactly) CSS
-
-
-### For the phylogeneticist
-
-TODO
-
-
+Of course, implementation is the bigger challenge. We currently have rough NexSS interpreters for the **ETE Toolkit** (in this repo) and **Mesquite** (stored elsewhere) to play with.
