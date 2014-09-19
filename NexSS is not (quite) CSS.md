@@ -10,7 +10,7 @@ NexSS overcomes this through **wishful thinking**, by simply assuming that the t
 
 #### Additional comparison operators for attribute testing
 
-Attribute selectors in NexSS resemble those in CSS, but with a wider range of operators (support for these may vary across implementations).
+Attribute selectors in NexSS resemble [those in CSS](http://www.w3.org/community/webed/wiki/Advanced_CSS_selectors), but with a wider range of operators (support for these may vary across implementations).
 
 - `=` equals
 - `!=` does not equal
@@ -63,11 +63,13 @@ Possible future plans include these additional places to check:
 
 #### Syntax is the same as CSS (but not as complete)
 
+Current NexSS interpreters don't support some advanced CSS features, like these:
+- selector tricks like `A > B` and `A + B`
+- pseudo-elements like `:before` and `:after`
+- multiple selectors for a ruleset like `A, B`
+- `@import` statements
+- `!important` to override normal inheritance
+
 #### Order of rules may trump specificity
 
-
-Compare nexss to CSS in terms of
-- [CSS basic nomenclature](http://www.w3.org/TR/CSS21/syndata.html)
-- [principles of inheritance and cascade](http://www.w3.org/wiki/Inheritance_and_cascade)
-- [advanced selector types (attribute selectors, etc)](http://www.w3.org/community/webed/wiki/Advanced_CSS_selectors)
-- pseudo-classes and pseudo-elements?
+Fully implementing the [inheritance and cascade](http://www.w3.org/wiki/Inheritance_and_cascade) behaviors of CSS is a tall order. Current implementations _(as of Sept 2014)_ fall short in their treatment of **specifity** of rules, relying instead on the original order of NexSS rulesets in the specified stylesheet(s). When in doubt, re-order and try again!
