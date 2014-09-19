@@ -37,7 +37,29 @@ node[nexss:habitatCount>=2] {
 
 #### Simplified testing of NeXML metadata
 
+NexSS simplifies the use of metadata by making logical assumptions about where a node's "property" might actually be found. For a simple test like this:
+```css
+node[nexss:iucnStatus=endangered] { ... }
+``` 
+... the NexSS interpreter should search all the following locations, returning the first match:
+- the attributes of the original NeXML `node` element
 
+    ```xml
+    <node nexss:iucnStatus="endangered" ... />
+    ```
+- any `meta` tags (children of the `node`) with a matching `property`
+
+    ```xml
+    <node ... >
+        <meta xsi:type="nex:LiteralMeta" 
+              property="nexss:iucnStatus" datatype="xsd:string" content="endangered" 
+        />
+    </node>
+    ```
+
+Possible future plans include these additional places to check:
+- other more distant `meta` elements that are somehow keyed to this node
+- all of the above, for an `otu` associated with this `node`
 
 #### Syntax is the same as CSS (but not as complete)
 
