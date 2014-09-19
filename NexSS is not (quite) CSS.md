@@ -1,0 +1,28 @@
+NexSS is similar in spirit and intent to CSS, but not quite the same. Here are the major differences:
+
+#### NeXSS operates on a "virtual DOM"
+
+NexSS encourages and leverages **tree thinking**. It uses the concepts and idioms of CSS but applies them to a hierarchical tree (and a surrounding figure) as its "document".
+
+It's important to note that this hierarchy **may not exist** in the source document. In NeXML and most other file formats that include rich tree data, the recognizable tree is constructed on-the-fly from collections of nodes and edges, related OTUs and various bits of metadata. While CSS can be used to style XML documents, working directly with such a tree is far beyond its capabilities.
+
+NexSS overcomes this through wishful thinking, by simply assuming that the tree we expect is present and (probably) rooted. So we can describe nodes and their properties (incl. metadata!), cladistic relationships as hierarchy, and tree-based visual styles. This puts the onus on the [NexSS interpreter](#TODO) to make sense of all this in a given tree-visualization app.
+
+#### Simplified testing of NeXML metadata
+
+Attribute selectors in NexSS resemble those in CSS, but with a wider range of operators (support for these may vary across implementations):
+- **=** equality
+- TODO
+- 
+- 
+
+#### Syntax is the same as CSS (but not as complete)
+
+#### Order of rules may trump specificity
+
+
+Compare nexss to CSS in terms of
+- [CSS basic nomenclature](http://www.w3.org/TR/CSS21/syndata.html)
+- [principles of inheritance and cascade](http://www.w3.org/wiki/Inheritance_and_cascade)
+- [advanced selector types (attribute selectors, etc)](http://www.w3.org/community/webed/wiki/Advanced_CSS_selectors)
+- pseudo-classes and pseudo-elements?
