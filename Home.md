@@ -6,4 +6,6 @@ We have a [NexSS spec](https://github.com/OpenTreeOfLife/phylostylotastic/blob/m
 
 Of course, implementation is the bigger challenge. We currently have rough NexSS interpreters for the **ETE Toolkit** (in this repo) and **Mesquite** (stored elsewhere) to play with.
 
+For more on this project's history and the tech involved, see the [[Links of interest]] page.
+
 _[TODO: Add credits, project history, and sponsorship information.]_
