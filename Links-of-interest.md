@@ -2,7 +2,15 @@
 
 _[TODO: Add links from original PhyloTastic hackathon]_
 
-[Our notes from the Sept 2014 "Tree For All" hackathon](https://docs.google.com/document/d/1UOZ6JgrpvDgALovGGZC3iB9R9Lzb9u9MPan4oj5zkx8/edit?usp=sharing)
+[Our notes from the Sept 2014 "Tree-for-all" hackathon](https://docs.google.com/document/d/1UOZ6JgrpvDgALovGGZC3iB9R9Lzb9u9MPan4oj5zkx8/edit?usp=sharing)
+
+#### Other CSS "dialects"
+
+[CartoCSS](http://www.developmentseed.org/blog/2011/feb/09/introducing-carto-css-map-styling-language/), used for map-styling
+
+[CSS in Adobe Flex](http://help.adobe.com/en_US/flex/using/WS2db454920e96a9e51e63e3d11c0bf62883-7ff2.html#WS2db454920e96a9e51e63e3d11c0bf62883-7fef) for styling UI components in concert with a theming system
+
+[Dynamic properties](http://msdn.microsoft.com/en-us/library/ms537634.aspx) were a feature in previous generations of Internet Explorer that allowed inline function calls as CSS declarations. 
 
 #### ETE Toolkit documentation
 
@@ -11,6 +19,10 @@ _[TODO: Add links from original PhyloTastic hackathon]_
 [NeXML tutorial](http://pythonhosted.org/ete2/tutorial/tutorial_nexml.html)
 
 [TreeView module reference](http://pythonhosted.org/ete2/reference/reference_treeview.html), including all available properties for `TreeStyle`, `NodeStyle`, and `TextFace` objects
+
+#### NeXML documentation
+
+[NeXML spec and manual](https://github.com/nexml/nexml/wiki/NeXML-Manual)
 
 #### Ideas for future development
 
