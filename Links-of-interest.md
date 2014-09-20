@@ -4,7 +4,7 @@ _[TODO: Add links from original PhyloTastic hackathon]_
 
 [Our notes from the Sept 2014 "Tree-for-all" hackathon](https://docs.google.com/document/d/1UOZ6JgrpvDgALovGGZC3iB9R9Lzb9u9MPan4oj5zkx8/edit?usp=sharing)
 
-#### Other CSS "dialects"
+#### Other CSS "dialects" for inspiration
 
 [CartoCSS](http://www.developmentseed.org/blog/2011/feb/09/introducing-carto-css-map-styling-language/), used for map-styling
 
@@ -20,9 +20,11 @@ _[TODO: Add links from original PhyloTastic hackathon]_
 
 [TreeView module reference](http://pythonhosted.org/ete2/reference/reference_treeview.html), including all available properties for `TreeStyle`, `NodeStyle`, and `TextFace` objects
 
-#### NeXML documentation
+#### Technical documentation
 
 [NeXML spec and manual](https://github.com/nexml/nexml/wiki/NeXML-Manual)
+
+[tinycss online docs](http://pythonhosted.org/tinycss/index.html)
 
 #### Ideas for future development
 
