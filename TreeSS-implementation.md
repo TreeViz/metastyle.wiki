@@ -6,7 +6,22 @@ This includes more detail on how the [early NexSS spec](https://github.com/TreeV
 
 ### CSS parsers for popular languages
 
-tiny.css and the like...
+When implementing TreeSS, it's easiest to use an existing CSS parser for your preferred language. These typically provide lexing and parsing of modern CSS, exposing a rule-set (or equivalent) that your program . What remains is to walk this rule set, check its selectors against the current tree elements, and style them according to the listed properties and values.
+
+- Python
+    - tinycss
+- JavaScript
+    - ?
+- R
+    - selectr
+
+_TODO: Do any of these "do more" to resolve selectors, automate property modifications, etc.?_
+
+_TODO: Do these provide syntax-error reporting? or do they silently ignore unrecognized/unparseable stuff?_
+
+_TODO: What about caching of matching elements, etc.? Do any parsers provide this?_
+
+_TOOD: Incorporate all of the above into a simple comparison grid here!_
 
 ### ANTLR (or similar) to generate lexers and parsers for some target languages
 
@@ -15,3 +30,8 @@ what this does for us, and doesn't; how much work remains; missing languages (R,
 ### Building on existing (partial) CSS parsers?
 
 E.g. R has a few that are quite limited, but might be extended.
+
+_TODO: Include (or link to) a quick glossary of CSS terms (e.g. selector, rule, ruleset, cascade) and simple definitions._
+
+_TODO: Outline types ("reading", "writing") and levels ("core", "full") of support for TreeSS)_
+
