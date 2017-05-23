@@ -1,4 +1,4 @@
-NexSS is similar in spirit and intent to CSS, but not quite the same. Here are the major differences:
+~~NexSS~~ TreeCSS is similar in spirit and intent to CSS, but not quite the same. Here are the major differences:
 
 #### NeXSS operates on a "virtual DOM"
 
