@@ -2,7 +2,7 @@
 
 _[TODO: Add links from original PhyloTastic hackathon]_
 
-[Previous wiki Home page for PhyloStyloTastic](../old-(PhyloStyloTastic)-Home)
+[Previous wiki Home page for PhyloStyloTastic](old-(PhyloStyloTastic)-Home)
 
 [Our notes from the Sept 2014 "Tree-for-all" hackathon](https://docs.google.com/document/d/1UOZ6JgrpvDgALovGGZC3iB9R9Lzb9u9MPan4oj5zkx8/edit?usp=sharing)
 
