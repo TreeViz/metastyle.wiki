@@ -1,4 +1,4 @@
-#### Project history
+### Project history
 
 _[TODO: Add links from original PhyloTastic hackathon]_
 
@@ -6,7 +6,7 @@ _[TODO: Add links from original PhyloTastic hackathon]_
 
 [Our notes from the Sept 2014 "Tree-for-all" hackathon](https://docs.google.com/document/d/1UOZ6JgrpvDgALovGGZC3iB9R9Lzb9u9MPan4oj5zkx8/edit?usp=sharing)
 
-#### Other CSS "dialects" for inspiration
+### Other CSS "dialects" for inspiration
 
 [CartoCSS](http://www.developmentseed.org/blog/2011/feb/09/introducing-carto-css-map-styling-language/), used for map-styling
 
@@ -14,7 +14,11 @@ _[TODO: Add links from original PhyloTastic hackathon]_
 
 [Dynamic properties](http://msdn.microsoft.com/en-us/library/ms537634.aspx) were a feature in previous generations of Internet Explorer that allowed inline function calls as CSS declarations. 
 
-#### ETE Toolkit documentation
+### CSS parsers for popular target languages
+
+See [this wiki page](https://github.com/TreeViz/metastyle/wiki/TreeSS-implementation#css-parsers-for-popular-languages) for tools we can use or build on. 
+
+### ETE Toolkit documentation
 
 [Understanding trees in ETE](http://pythonhosted.org/ete2/tutorial/tutorial_trees.html?highlight=ancestors#understanding-ete-trees)
 
@@ -22,13 +26,13 @@ _[TODO: Add links from original PhyloTastic hackathon]_
 
 [TreeView module reference](http://pythonhosted.org/ete2/reference/reference_treeview.html), including all available properties for `TreeStyle`, `NodeStyle`, and `TextFace` objects
 
-#### Technical documentation
+### Technical documentation
 
 [NeXML spec and manual](https://github.com/nexml/nexml/wiki/NeXML-Manual)
 
 [tinycss online docs](http://pythonhosted.org/tinycss/index.html)
 
-#### Ideas for future development
+### Ideas for future development
 
 [Ideas for a simple XSLT implementation](http://www.xml.com/pub/a/2004/09/08/tree.html)
 
