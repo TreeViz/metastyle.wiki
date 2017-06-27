@@ -13,7 +13,12 @@ When implementing TreeSS, it's easiest to use an existing CSS parser for your pr
     - [cssutils](https://pythonhosted.org/cssutils/)
 
 - JavaScript
-    - ?
+    - [css](https://www.npmjs.com/package/css/)
+    - [rework](https://github.com/reworkcss/rework) might be helpful for, e.g., evaluating exressions
+    - [css-js](https://www.npmjs.com/package/css-js)
+    - [cssparser](https://www.npmjs.com/package/cssparser)
+    - [parse-css](https://github.com/tabatkins/parse-css)
+    - [JSCSSP](http://glazman.org/JSCSSP/) is pre-release, but promising
 
 - R
     - selectr
