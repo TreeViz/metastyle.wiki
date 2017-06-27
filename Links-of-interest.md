@@ -32,6 +32,18 @@ See [this wiki page](https://github.com/TreeViz/metastyle/wiki/TreeSS-implementa
 
 [tinycss online docs](http://pythonhosted.org/tinycss/index.html)
 
+
+### Odes to plain text and tidiness
+_TODO: Move this to a wiki in `TreeViz/metadata`?_
+
+[The future of education is plain text](https://simplystatistics.org/2017/06/13/the-future-of-education-is-plain-text/), see also the [common issues/nits being picked](https://news.ycombinator.com/item?id=14545250) and sensible defaults emerge
+
+[Our early notes on tidy data](https://docs.google.com/document/d/1xrSMQdozht8AR2JJ58JJ8rfvrjjL_N3DfNhx--mTwyw/edit#heading=h.712rudyqn5yc), caveats and limitations
+
+[Toward tidy analysis](https://simplystatistics.org/2017/05/24/toward-tidy-analysis/)
+
+[Data rectangling](https://speakerdeck.com/jennybc/data-rectangling)
+
 ### Ideas for future development
 
 [Ideas for a simple XSLT implementation](http://www.xml.com/pub/a/2004/09/08/tree.html)
