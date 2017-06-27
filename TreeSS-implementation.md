@@ -55,7 +55,9 @@ But generally speaking, we should try to use existing CSS parsers (above) instea
 
 ### Building on existing (partial) CSS parsers?
 
-E.g. R has a few that are quite limited, but might be extended.
+For example, R has a few parsers (links above) that are quite limited, but might be extended.
+
+***
 
 _TODO: Include (or link to) a quick glossary of CSS terms (e.g. selector, rule, ruleset, cascade) and simple definitions._
 
