@@ -9,9 +9,12 @@ This includes more detail on how the [early NexSS spec](https://github.com/TreeV
 When implementing TreeSS, it's easiest to use an existing CSS parser for your preferred language. These typically provide lexing and parsing of modern CSS, exposing a rule-set (or equivalent) that your program . What remains is to walk this rule set, check its selectors against the current tree elements, and style them according to the listed properties and values.
 
 - Python
-    - tinycss
+    - [tinycss](https://tinycss.readthedocs.io/en/latest/) (used in [ETE proof-of-concept](https://github.com/TreeViz/metastyle#phylostylotastic))
+    - [cssutils](https://pythonhosted.org/cssutils/)
+
 - JavaScript
     - ?
+
 - R
     - selectr
 
