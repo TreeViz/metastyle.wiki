@@ -28,7 +28,10 @@ _TOOD: Incorporate all of the above into a simple comparison grid here!_
 
 ### ANTLR (or similar) to generate lexers and parsers for some target languages
 
-what this does for us, and doesn't; how much work remains; missing languages (R, others?)
+[ANTLR](http://www.antlr.org/) is a powerful parser generator with runtime support for several popular languages. It includes a pretty comprehensive [CSS grammar](https://github.com/antlr/grammars-v4/tree/master/css3) that _might_ be useful if we need to add new keywords or elements for TreeCSS.
+
+But generally speaking, we should try to use existing CSS parsers (above) instead. Most of our work will involve interpreting parsed TreeCSS and applying styles in the idiom of each runtime host (tree viewer). Note that ANTLR [doesn't currently support](https://github.com/antlr/antlr4/blob/master/doc/targets.md) some of our target languages, notably R.
+
 
 ### Building on existing (partial) CSS parsers?
 
