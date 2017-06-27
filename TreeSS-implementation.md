@@ -21,7 +21,22 @@ When implementing TreeSS, it's easiest to use an existing CSS parser for your pr
     - [JSCSSP](http://glazman.org/JSCSSP/) is pre-release, but promising
 
 - R
-    - selectr
+    - [css.parser](https://www.rdocumentation.org/packages/highlight/versions/0.4.7/topics/css.parser)
+      > A minimal (very limited) CSS parser included in the R `highlight` package.
+    - [rvest](https://cran.r-project.org/web/packages/rvest/rvest.pdf)
+      > Wrappers around the 'xml2' and 'httr' packages to make it easy to
+        download, then manipulate, HTML and XML. [See the section titled 'CSS
+        selector support' for details and limitations.]
+    - [selectr](http://cran.cnr.berkeley.edu/web/packages/selectr/selectr.pdf)
+      > Translates a CSS3 selector into an equivalent XPath expression. This allows
+        us to use CSS selectors when working with the XML package as it can only
+        evaluate XPath expressions. Also provided are convenience functions useful
+        for using CSS selectors on XML nodes. This package is a port of the Python
+        package 'cssselect' (<https://pythonhosted.org/cssselect/>).
+    - [Rcssplot](http://cran.cnr.berkeley.edu/web/packages/Rcssplot/Rcssplot.pdf)
+      [Rcssplot Examples](https://github.com/tkonopka/Rcssplot/wiki/Examples)
+      > Provides a means to style plots through cascading style sheets.  This
+        separates the aesthetics from the data crunching in plots and charts
 
 _TODO: Do any of these "do more" to resolve selectors, automate property modifications, etc.?_
 
