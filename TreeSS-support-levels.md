@@ -14,3 +14,5 @@ Perhaps we could use Olympic medals as a commonly-understood basis? Each represe
 ### Reading vs. writing
 
 This is more straightforward. A program with **reading** support can parse and apply TreeSS to a tree. A program with **writing** support can generate valid TreeSS stylesheets based on style and layout choices made within the program, typically through a friendlier UI.
+
+So a given app/version might be described as Gold-level Reading, or Silver-level Reading and Bronze-level Writing (i.e., it can parse and apply more features than it can write on-the-fly).
