@@ -1,1 +1,1 @@
-_TODO: List keywords from the Chicago workshop notes, plus others we need to populate the language._
+_TODO: List keywords from the Chicago workshop notes, plus others we need to populate the language. Do we introduce any new units vs. CSS (e.g., degrees/radians for an arc)?_
