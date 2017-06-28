@@ -6,6 +6,8 @@ Perhaps we could use Olympic medals as a commonly-understood basis? Each represe
 
 **Bronze support** meets [our "most wanted" viz requirements](https://github.com/TreeViz/metastyle/blob/master/design/viz_targets_exercise/targets.md), as [shown here](https://github.com/TreeViz/metastyle/blob/master/design/viz_targets_exercise/tree_viz_targets.pdf).
 
+_TODO: Or is [this list from phylotastic portal docs](https://github.com/phylotastic/phylotastic-portal/blob/master/design/viz_targets.md) a better summary of core features?_
+
 **Silver support** might include adjacent/margin display of attributes alongside the tree proper.
 
 **Gold support** might include live evaluation of expressions and other aspiration features.
