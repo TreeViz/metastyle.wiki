@@ -4,9 +4,11 @@ As tree viewers and editors adopt TreeSS, it's likely that we'll see uneven supp
 
 Perhaps we could use Olympic medals as a commonly-understood basis? Each represents support for a chosen set of needed/wanted/aspirational features:
 
-**Bronze support** meets [our "most wanted" viz requirements](https://github.com/TreeViz/metastyle/blob/master/design/viz_targets_exercise/targets.md), as [shown here](https://github.com/TreeViz/metastyle/blob/master/design/viz_targets_exercise/tree_viz_targets.pdf).
+**Bronze support** meets [our "most wanted" viz requirements](https://github.com/phylotastic/phylotastic-portal/blob/master/design/viz_targets.md), as [shown here](https://github.com/phylotastic/phylotastic-portal/blob/master/design/priority_tree_viz_features.pptx).
 
-_TODO: Or is [this list from phylotastic portal docs](https://github.com/phylotastic/phylotastic-portal/blob/master/design/viz_targets.md) a better summary of core features?_
+_TODO: Replace these similar links in this repo, with the ones above?_
+ - _https://github.com/TreeViz/metastyle/blob/master/design/viz_targets_exercise/targets.md_
+ - _https://github.com/TreeViz/metastyle/blob/master/design/viz_targets_exercise/tree_viz_targets.pdf_
 
 **Silver support** might include adjacent/margin display of attributes alongside the tree proper.
 
