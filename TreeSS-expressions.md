@@ -11,4 +11,11 @@ N.B. **CSS expressions (aka "dynamic properties") have long been deprecated**, e
 
 **Would expressions potentially ruin performance?** Since some properties are dependent on others, they might need frequent recalculation. But maybe we always assume a total refresh of all styles.
 
-In any case, we can't dodge this challenge. Some of our [core use cases](_TODO:link to top ten!_) require styles that depend on tree properties. We might consider extending the newer [`attr`](https://www.w3.org/TR/2013/CR-css3-values-20130730/#attr) and [`calc`](https://www.w3.org/TR/2013/CR-css3-values-20130730/#calc) functions in CSS3, esp. so each can refer to adjacent elements (e.g. an edge's source node).
+In any case, we can't dodge this challenge. Some of our [core use cases](_TODO:link to top ten!_) require styles that depend on tree properties. We might consider extending the newer [`attr`](https://www.w3.org/TR/2013/CR-css3-values-20130730/#attr) and [`calc`](https://www.w3.org/TR/2013/CR-css3-values-20130730/#calc) functions in [CSS3](https://www.w3.org/TR/2013/CR-css3-values-20130730/#functional-notation), esp. so each can refer to adjacent elements, e.g. an edge's target node:
+
+```css
+.edge[support < 0.5] {
+	thickness: calc( node.support * 10px );
+}
+```
+If we can't handle something like this, we'd need to add scripting support (JS or otherwise) as a requirement. Probably better for our property-resolution code to conflate closely-related element. So looking for 'support' on an edge would ultimately check its adjacent node (and perhaps the tree?) as a last resort.
