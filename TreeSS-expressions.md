@@ -18,4 +18,4 @@ In any case, we can't dodge this challenge. Some of our [core use cases](_TODO:l
 	thickness: calc( node.support * 10px );
 }
 ```
-If we can't handle something like this, we'd need to add scripting support (JS or otherwise) as a requirement. Probably better for our property-resolution code to conflate closely-related element. So looking for 'support' on an edge would ultimately check its adjacent node (and perhaps the tree?) as a last resort.
+If we can't handle something like this, we'd need to add scripting support (JS or otherwise) as a requirement. It's probably better for our **property-resolution code** to conflate closely-related elements. So looking for 'support' on an edge would ultimately check its adjacent node (and perhaps the tree?) as a last resort. We do some of this now [in the ETE proof-of-concept code](https://github.com/TreeViz/metastyle/blob/f10f89a7def300aa9e9f16b29a49595b327da1a1/pstastic.py#L553-L568), but it doesn't yet consider phylogenetic relationships when looking for a matching property.
